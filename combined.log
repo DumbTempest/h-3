@@ -1,0 +1,184 @@
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"GET /about","service":"season-tickets"}
+{"level":"info","message":"GET /favicon.ico","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"GET /","service":"season-tickets"}
+{"level":"info","message":"GET /favicon.ico","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"GET /","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"GET /","service":"season-tickets"}
+{"level":"info","message":"GET /","service":"season-tickets"}
+{"level":"info","message":"GET /","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /favicon.ico","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"GET /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams/3/packages","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams/2/packages","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams/2/packages","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams/2/packages","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"GET /api/subscriptions/4","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/4/assign-ticket","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/4/use-ticket","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/4/use-ticket","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/4/cancel","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/4/assign-ticket","service":"season-tickets"}
+{"level":"info","message":"PUT /api/subscriptions/4/renew","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/4/calculate-price","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/4/calculate-price","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/4/calculate-price","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/process-renewals","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/process-renewals","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/logout","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"GET /api/subscriptions/undefined","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"GET /api/subscriptions/undefined","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"GET /api/subscriptions/5","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams/54/packages","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/7/cancel","service":"season-tickets"}
+{"level":"info","message":"GET /api/subscriptions/8","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/12/assign-ticket","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/12/use-ticket","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/12/use-ticket","service":"season-tickets"}
+{"level":"info","message":"PUT /api/subscriptions/79/settings","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/13/use-ticket","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/13/cancel","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/13/use-ticket","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/validate","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/validate","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/validate","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/logout","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/SUB_ID/assign-ticket","service":"season-tickets"}
+{"level":"info","message":"GET /api/subscriptions/SUB_ID","service":"season-tickets"}
+{"level":"info","message":"GET /api/subscriptions/SUB_ID","service":"season-tickets"}
+{"level":"info","message":"GET /api/subscriptions/2","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/2/assign-ticket","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/2/use-ticket","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/2/use-ticket","service":"season-tickets"}
+{"level":"info","message":"PUT /api/subscriptions/2/settings","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/validate","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/logout","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/token","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"GET /api/subscriptions/16","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"GET /api/teams/26/packages","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"PUT /api/subscriptions/59/settings","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/19/calculate-price","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/20/use-ticket","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/20/cancel","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions/20/use-ticket","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/auth/logout","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"PUT /api/subscriptions/ID/settings","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"Season Tickets server running on port 3001","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
+{"level":"info","message":"POST /api/subscriptions","service":"season-tickets"}
